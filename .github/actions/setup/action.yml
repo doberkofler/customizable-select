@@ -3,6 +3,8 @@ runs:
   using: composite
   steps:
     - uses: pnpm/action-setup@v6
+      with:
+        version: latest
 
     - uses: actions/setup-node@v5
       with:
