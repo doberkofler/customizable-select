@@ -8,7 +8,7 @@ The project uses `pnpm`, `vite`, `tsdown`, `vitest`, `playwright`, `typedoc`, `o
 
 ### Mandatory Validation After Code Changes
 
-- Run `pnpm run ci` and `pnpm run integration-test` after code changes.
+- Run `pnpm run verify` and `pnpm run integration-test` after code changes.
 - A task is complete only when both commands finish successfully with no errors and no warnings.
 
 ### Core Commands
@@ -26,7 +26,7 @@ The project uses `pnpm`, `vite`, `tsdown`, `vitest`, `playwright`, `typedoc`, `o
 - `pnpm run integration-test` - run Playwright e2e tests.
 - `pnpm run docs:api` - generate TypeDoc API docs.
 - `pnpm run screenshot` - capture the demo screenshot.
-- `pnpm run ci` - run typecheck, lint, CSS lint, format check, library build, demo build, docs, and tests.
+- `pnpm run verify` - run typecheck, lint, CSS lint, format check, library build, demo build, docs, and tests.
 
 ## Source Layout
 

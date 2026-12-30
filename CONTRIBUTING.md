@@ -27,7 +27,7 @@ Open the local Vite URL shown in the terminal to view the demo.
 - `pnpm run integration-test` - Run Playwright integration tests.
 - `pnpm run docs:api` - Generate TypeDoc API documentation into `docs/api/`.
 - `pnpm run screenshot` - Capture `docs/images/customizable-select-demo.png`.
-- `pnpm run ci` - Run typecheck, lint, CSS lint, format check, library build, demo build, docs, and tests.
+- `pnpm run verify` - Run typecheck, lint, CSS lint, format check, library build, demo build, docs, and tests.
 
 ## Demo Verification
 

@@ -247,8 +247,8 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Creates an enhancement without adding it to the factory registry.
-	 * @param source Native form control to enhance.
-	 * @param options Component configuration.
+	 * @param source - Native form control to enhance.
+	 * @param options - Component configuration.
 	 */
 	public constructor(source: HTMLInputElement | HTMLSelectElement, options: CustomizableSelectOptions<TData> = {}) {
 		this.source = source;
@@ -346,9 +346,9 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Registers a typed component-event listener.
-	 * @param type Component event name.
-	 * @param listener Listener receiving the event type associated with the name.
-	 * @param options Native event-listener options.
+	 * @param type - Component event name.
+	 * @param listener - Listener receiving the event type associated with the name.
+	 * @param options - Native event-listener options.
 	 */
 	public addEventListener<K extends keyof CustomizableSelectEventMap<TData>>(
 		type: K,
@@ -360,9 +360,9 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Removes a typed component-event listener.
-	 * @param type Component event name.
-	 * @param listener Previously registered listener.
-	 * @param options Native event-listener options.
+	 * @param type - Component event name.
+	 * @param listener - Previously registered listener.
+	 * @param options - Native event-listener options.
 	 */
 	public removeEventListener<K extends keyof CustomizableSelectEventMap<TData>>(
 		type: K,
@@ -408,7 +408,7 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Replaces all local options while retaining valid current values.
-	 * @param options New local option set.
+	 * @param options - New local option set.
 	 */
 	public setOptions(options: readonly CustomizableSelectOption<TData>[]): void {
 		this.#assertActive();
@@ -433,8 +433,8 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Replaces the current value after string normalization and locked-value enforcement.
-	 * @param value New single or multiple value.
-	 * @param options Per-update event and unknown-value behavior.
+	 * @param value - New single or multiple value.
+	 * @param options - Per-update event and unknown-value behavior.
 	 */
 	public setValue(value: CustomizableSelectValue | readonly CustomizableSelectValue[] | null, options: CustomizableSelectSetValueOptions = {}): void {
 		this.#assertActive();
@@ -474,8 +474,8 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Merges options into the local set and selects them.
-	 * @param options Options to merge and select.
-	 * @param setValueOptions Per-update event and unknown-value behavior.
+	 * @param options - Options to merge and select.
+	 * @param setValueOptions - Per-update event and unknown-value behavior.
 	 */
 	public setSelectedOptions(options: readonly CustomizableSelectOption<TData>[], setValueOptions: CustomizableSelectSetValueOptions = {}): void {
 		this.#assertActive();
@@ -492,7 +492,7 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Changes selection cardinality and synchronizes a select source's multiple state.
-	 * @param multiple Whether multiple values are allowed.
+	 * @param multiple - Whether multiple values are allowed.
 	 */
 	public setMultiple(multiple: boolean): void {
 		this.#assertActive();
@@ -512,7 +512,7 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Changes disabled state on both the component and native source.
-	 * @param disabled Whether all interaction and form submission are disabled.
+	 * @param disabled - Whether all interaction and form submission are disabled.
 	 */
 	public setDisabled(disabled: boolean): void {
 		this.#assertActive();
@@ -526,7 +526,7 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Changes readonly state while retaining keyboard focusability.
-	 * @param readOnly Whether user value changes are prevented.
+	 * @param readOnly - Whether user value changes are prevented.
 	 */
 	public setReadOnly(readOnly: boolean): void {
 		this.#assertActive();
@@ -542,7 +542,7 @@ export class CustomizableSelect<TData = unknown> {
 
 	/**
 	 * Updates the component color scheme.
-	 * @param theme Light, dark, or system (follows OS preference).
+	 * @param theme - Light, dark, or system (follows OS preference).
 	 */
 	public setTheme(theme: ThemeMode): void {
 		this.#assertActive();
@@ -1047,8 +1047,8 @@ export class CustomizableSelect<TData = unknown> {
 
 /**
  * Creates and registers a component, replacing any instance already attached to the source.
- * @param target Source element or selector resolving to one.
- * @param options Component configuration.
+ * @param target - Source element or selector resolving to one.
+ * @param options - Component configuration.
  * @returns The registered component instance.
  */
 export function createCustomizableSelect<TData = unknown>(
@@ -1064,7 +1064,7 @@ export function createCustomizableSelect<TData = unknown>(
 
 /**
  * Returns the factory-created component attached to a source, if present.
- * @param target Source element or selector resolving to one.
+ * @param target - Source element or selector resolving to one.
  * @returns The registered instance, if one exists.
  */
 export function getCustomizableSelect<TData = unknown>(target: string | HTMLInputElement | HTMLSelectElement): CustomizableSelect<TData> | undefined {
@@ -1073,7 +1073,7 @@ export function getCustomizableSelect<TData = unknown>(target: string | HTMLInpu
 
 /**
  * Destroys the factory-created component attached to a source.
- * @param target Source element or selector resolving to one.
+ * @param target - Source element or selector resolving to one.
  */
 export function destroyCustomizableSelect(target: string | HTMLInputElement | HTMLSelectElement): void {
 	getCustomizableSelect(target)?.destroy();

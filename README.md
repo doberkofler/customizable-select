@@ -129,6 +129,6 @@ Read the [complete guide](./docs/guide.md) for option semantics, accessibility, 
 
 ```bash
 pnpm install
-pnpm run ci
+pnpm run verify
 pnpm run integration-test
 ```
